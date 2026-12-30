@@ -1,54 +1,52 @@
-<div align="center">
+![Harsh Pujara · Machine learning, personal finance and computer vision](./paths.svg)
 
-# Hi, I’m Harsh Pujara
+<p align="center">
+  <a href="https://github.com/HPujara/lakshya"><b>01 &nbsp; Lakshya</b></a> &nbsp; ─── &nbsp;
+  <a href="https://github.com/HPujara/upi-payment-intelligence"><b>02 &nbsp; UPI Intelligence</b></a> &nbsp; ─── &nbsp;
+  <a href="https://github.com/HPujara/craterscope"><b>03 &nbsp; CraterScope</b></a>
+</p>
 
-**I build tools to explore how money moves in India.**
+I’m Harsh, a technical student who started building a financial planner to answer a question of my own. **If I invest every month until I’m 60, how long could I live on the money?**
 
-[Financial planning](#lakshya) · [Payment systems](https://github.com/HPujara/upi-payment-intelligence) · [Computer vision](https://github.com/HPujara/craterscope)
+I like testing the part of a model that’s easiest to take for granted. What if a crash happens just before retirement? What if the simplest forecast wins?
 
-</div>
+## 01 &nbsp; [Lakshya](https://github.com/HPujara/lakshya) &nbsp; / &nbsp; Planning for uncertainty
 
-I got interested in personal finance through a question I kept coming back to. If I invest every month, how much could I have at 60, and how long would it last?
+I built an offline planner for India. It lets you change one assumption and replay the same **4,000 market paths**. In one example, limiting equity exposure reduced the drawdown but also made the goal harder to fund. You can see the monthly contribution it would take to close that gap.
 
-That question became Lakshya. The part I enjoy most is taking a number that looks convincing on a dashboard, changing one assumption and seeing how much of the answer holds up.
+[![Explore the retirement income example in Lakshya](https://raw.githubusercontent.com/HPujara/lakshya/main/docs/screens/retirement.png)](https://github.com/HPujara/lakshya)
 
-## Lakshya
-
-[**Explore the project →**](https://github.com/HPujara/lakshya)
-
-Start with a goal or just enter a monthly investment mix. The planner draws 4,000 possible paths from historical returns. You can move a market crash from the first year to the last, compare the shortfalls and see how retirement spending changes the outcome.
-
-[![Lakshya retirement example showing how many simulated portfolios covered each monthly bill](https://raw.githubusercontent.com/HPujara/lakshya/main/docs/screens/retirement.png)](https://github.com/HPujara/lakshya)
-
-`Python` · `JavaScript` · `SQLite` · `Historical simulation`
-
-## Two other questions I’ve worked on
+[Run the synthetic demo →](https://github.com/HPujara/lakshya#try-the-model) &nbsp; · &nbsp; [Read the risk experiment →](https://github.com/HPujara/lakshya/blob/main/docs/risk-plan.md)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Why do UPI payments fail?](https://github.com/HPujara/upi-payment-intelligence)
+### 02 &nbsp; [UPI Intelligence](https://github.com/HPujara/upi-payment-intelligence)
+
+**Why did more payments fail?**
 
 [![UPI Payment Intelligence dashboard](https://raw.githubusercontent.com/HPujara/upi-payment-intelligence/main/docs/screens/explore.png)](https://github.com/HPujara/upi-payment-intelligence)
 
-A spike in declines can come from changes within banks or a shift in where transactions happen. I separated those effects and looked for technical problems that kept recurring.
+I separated changes in bank-level failure rates from shifts in where people made payments. Then I looked for recurring technical declines.
 
-`Python` · `SQL` · `Payments`
+`Python` &nbsp; `SQL` &nbsp; `Payments`
 
 </td>
 <td width="50%" valign="top">
 
-### [Can a camera spot a pothole?](https://github.com/HPujara/craterscope)
+### 03 &nbsp; [CraterScope](https://github.com/HPujara/craterscope)
 
-[![CraterScope showing pothole detection in a road image](https://raw.githubusercontent.com/HPujara/craterscope/main/craterscope-main/docs/screenshots/02_image_detection.png)](https://github.com/HPujara/craterscope)
+**Can a camera spot a pothole?**
 
-CraterScope uses classical image processing to detect potholes in road photos and videos. You can inspect the intermediate images to see exactly how a patch of road became a detection.
+[![CraterScope detecting potholes in a road photograph](https://raw.githubusercontent.com/HPujara/craterscope/main/craterscope-main/docs/screenshots/02_image_detection.png)](https://github.com/HPujara/craterscope)
 
-`Python` · `OpenCV` · `Streamlit`
+I used classical image processing to detect potholes in photos and video. You can follow the intermediate images from road surface to detection.
+
+`Python` &nbsp; `OpenCV` &nbsp; `Streamlit`
 
 </td>
 </tr>
 </table>
 
-If you spot an assumption worth questioning, I’d love to hear about it in the project’s issues.
+**Have a counterexample?** Open an issue on the project with the assumption you’d change. I’d love to try it.
