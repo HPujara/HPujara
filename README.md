@@ -1,4 +1,4 @@
-![Harsh Pujara · Machine learning, personal finance and computer vision](./paths.svg)
+![Harsh Pujara · Machine learning, personal finance and computer vision](./profile-banner.png)
 
 <p align="center">
   <a href="https://github.com/HPujara/lakshya"><b>01 &nbsp; Lakshya</b></a> &nbsp; ─── &nbsp;
